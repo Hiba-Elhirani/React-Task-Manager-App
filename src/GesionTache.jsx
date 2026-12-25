@@ -192,7 +192,7 @@ export default function Acceuil(){
                         <span>{totaleTache}</span>
                     </div>
                     <div className="overdueTask">
-                        <h2>Nombre Total des Taches:</h2>
+                        <h2>Nombre Total des Taches en Retard:</h2>
                         <span>{nbRetard}</span>
                     </div>
                 </div>
